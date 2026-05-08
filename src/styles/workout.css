@@ -1,0 +1,131 @@
+.workout-hero {
+  padding: 60px 0;
+  text-align: center;
+  background: #f5f7fa;
+}
+
+.workout-hero h1 {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.workout-hero p {
+  font-style: italic;
+}
+
+.workout-videos {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.video-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.video-card {
+  width: 260px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.video-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.video-card h3 {
+  padding: 15px;
+}
+
+.workout-container {
+  padding: 40px;
+  text-align: center;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.workout-section {
+  margin-bottom: 40px;
+}
+
+.video-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 15px;
+}
+
+.video-card {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.video-card:hover {
+  transform: scale(1.05);
+}
+.card, .video-card, .diet-card {
+  background: white;
+  border-radius: 16px;
+  padding: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+.video-card iframe {
+  border-radius: 10px;
+}
+
+.workout-section {
+  margin-bottom: 40px;
+}
+
+.workout-section h3 {
+  margin-bottom: 15px;
+}
+.workout-hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+}
+
+.workout-container {
+  padding: 40px;
+}
+
+.workout-section {
+  margin-bottom: 40px;
+}
+
+.video-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.video-card {
+  background: white;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.video-card iframe {
+  border-radius: 10px;
+}

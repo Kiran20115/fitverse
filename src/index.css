@@ -11,3 +11,14 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+:root {
+  --primary: #2ecc71;
+  --secondary: #27ae60;
+  --bg: #f9fafb;
+  --text: #2c3e50;
+}
+
+body {
+  background: var(--bg);
+  font-family: 'Poppins', sans-serif;
+}

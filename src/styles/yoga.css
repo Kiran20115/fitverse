@@ -1,0 +1,103 @@
+.yoga-hero {
+  padding: 60px 0;
+  text-align: center;
+  background: #f5f7fa;
+}
+
+.yoga-hero h1 {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.yoga-hero p {
+  font-style: italic;
+}
+
+.yoga-videos {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.video-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.video-card {
+  width: 260px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.video-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.video-card h3 {
+  padding: 15px;
+}
+.yoga-page {
+  padding: 40px;
+  text-align: center;
+}
+
+.subtitle {
+  margin-bottom: 30px;
+  color: gray;
+}
+
+.yoga-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.yoga-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.yoga-card h3 {
+  margin-top: 10px;
+}
+.card, .video-card, .diet-card {
+  background: white;
+  border-radius: 16px;
+  padding: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+.yoga-hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+}
+
+.yoga-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+
+.yoga-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  padding: 10px;
+  text-align: center;
+}

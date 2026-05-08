@@ -1,0 +1,81 @@
+/* Background */
+.auth-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* 🔥 Light blue premium gradient */
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+}
+
+/* Card */
+.auth-box {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 16px;
+  width: 360px;
+  text-align: center;
+
+  /* Glass effect */
+  backdrop-filter: blur(12px);
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Title */
+.auth-box h2 {
+  margin-bottom: 20px;
+  color: #1e3a5f;
+}
+
+/* Inputs */
+.auth-box input,
+.auth-box select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: 0.3s;
+}
+
+.auth-box input:focus,
+.auth-box select:focus {
+  border-color: #3f78a3;
+  box-shadow: 0 0 5px rgba(63,120,163,0.3);
+}
+
+/* Button */
+.auth-box button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+
+  background: #3f78a3;
+  color: white;
+  border: none;
+  border-radius: 10px;
+
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.auth-box button:hover {
+  background: #2f5f85;
+}
+
+/* Toggle text */
+.toggle-text {
+  margin-top: 15px;
+  color: #3f78a3;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.toggle-text:hover {
+  text-decoration: underline;
+}
